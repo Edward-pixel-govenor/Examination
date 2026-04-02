@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <rect width="180" height="180" fill="#8d6b4c"/>
+  <path d="M0 36h180M0 72h180M0 108h180M0 144h180" stroke="#76583f" stroke-width="4"/>
+  <g stroke="#a98461" stroke-width="2" opacity=".7">
+    <path d="M10 18h88"/>
+    <path d="M110 18h56"/>
+    <path d="M24 52h74"/>
+    <path d="M116 50h42"/>
+    <path d="M12 90h58"/>
+    <path d="M78 88h92"/>
+    <path d="M18 126h84"/>
+    <path d="M114 124h48"/>
+    <path d="M8 164h68"/>
+    <path d="M82 160h88"/>
+  </g>
+</svg>

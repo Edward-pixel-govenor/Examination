@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <rect width="180" height="180" fill="#dfd2bf"/>
+  <path d="M60 0v180M120 0v180M0 60h180M0 120h180" stroke="#cabaa4" stroke-width="5"/>
+  <g stroke="#efe4d1" stroke-width="2" opacity=".55">
+    <path d="M10 18h40"/>
+    <path d="M72 28h35"/>
+    <path d="M132 18h32"/>
+    <path d="M16 82h24"/>
+    <path d="M80 76h28"/>
+    <path d="M132 92h26"/>
+    <path d="M18 145h36"/>
+    <path d="M74 136h30"/>
+    <path d="M126 144h26"/>
+  </g>
+</svg>
